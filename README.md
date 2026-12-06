@@ -3,11 +3,17 @@
 Shared [dev container Features](https://containers.dev/implementors/features/) used by CLHbid.com
 repositories, published to GitHub Container Registry.
 
+> [!IMPORTANT]
+> **Archived.** `1password-commit-signing`, this repository's only Feature, is retired: 1Password
+> signing stalls unattended agent runs whenever 1Password is locked. CLHbid repositories now sign
+> commits through the SSH agent VS Code forwards from the host. See
+> [com#2702](https://github.com/clhbid/clhbid.com/issues/2702).
+
 ## Features
 
 | Feature                    | ID                                                                | Status      |
 | -------------------------- | ----------------------------------------------------------------- | ----------- |
-| `1password-commit-signing` | `ghcr.io/clhbid/devcontainer-features/1password-commit-signing:1` | Built, awaiting first publish to GHCR |
+| `1password-commit-signing` | `ghcr.io/clhbid/devcontainer-features/1password-commit-signing:1` | Archived    |
 
 ## Platform support
 
